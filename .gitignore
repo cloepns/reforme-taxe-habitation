@@ -1,0 +1,19 @@
+# Données (déposées sur Zenodo)
+data/
+
+# Sorties (regénérées par les scripts)
+output/
+
+# Fichiers de session R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Fichiers temporaires
+~$*
+.DS_Store
+Thumbs.db
+
+.RDataTmp
+*.RData
+*.rds

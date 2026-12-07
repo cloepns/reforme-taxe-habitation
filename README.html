@@ -1,0 +1,1638 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>README.knit</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+<style type="text/css">
+:root {
+--accent: #6f42c1;
+--accent-light: #f5f0ff;
+--accent-dark: #553098;
+--ink: #1f2328;
+--muted: #59636e;
+--border: #d0d7de;
+--bg-card: #f6f8fa;
+--code-bg: rgba(175, 184, 193, 0.2);
+}
+* { box-sizing: border-box; }
+body {
+max-width: 900px;
+margin: 0 auto;
+padding: 2.5rem 2rem 5rem;
+font-family: -apple-system, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+font-size: 16px;
+color: var(--ink);
+line-height: 1.6;
+background: #ffffff;
+}
+div[align="center"] { text-align: center; }
+div[align="center"] img { margin: 0 2px; }
+div[align="center"] p { color: var(--muted); margin: 0.3rem 0; }
+h1 {
+font-size: 2rem;
+font-weight: 600;
+padding-bottom: 0.3em;
+border-bottom: 1px solid var(--border);
+margin-bottom: 0.6rem;
+}
+h2 {
+font-size: 1.5rem;
+font-weight: 600;
+color: var(--accent-dark);
+padding-bottom: 0.3em;
+border-bottom: 1px solid var(--border);
+margin-top: 2.2rem;
+}
+h3 {
+font-size: 1.2rem;
+font-weight: 600;
+color: var(--ink);
+margin-top: 1.6rem;
+}
+h4, h5 {
+font-size: 1rem;
+font-weight: 600;
+margin-top: 1.2rem;
+}
+a {
+color: var(--accent);
+text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+hr {
+border: none;
+border-top: 1px solid var(--border);
+margin: 1.8rem 0;
+}
+
+code {
+background: var(--code-bg);
+color: var(--ink);
+padding: 0.15em 0.35em;
+border-radius: 4px;
+font-size: 0.85em;
+font-family: ui-monospace, "SF Mono", Consolas, "Courier New", monospace;
+}
+pre {
+background: var(--bg-card);
+border: 1px solid var(--border);
+border-radius: 6px;
+padding: 1rem;
+overflow-x: auto;
+font-size: 0.85em;
+line-height: 1.5;
+}
+pre code {
+background: none;
+padding: 0;
+font-size: 1em;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin: 1rem 0;
+font-size: 0.95em;
+}
+th, td {
+border: 1px solid var(--border);
+padding: 0.5rem 0.8rem;
+text-align: left;
+}
+th {
+background: var(--bg-card);
+font-weight: 600;
+}
+
+blockquote {
+border-left: 0.25em solid var(--border);
+color: var(--muted);
+padding: 0 1em;
+margin: 1rem 0;
+}
+
+body > ul:first-of-type {
+background: var(--accent-light);
+border-radius: 6px;
+padding: 1rem 1.5rem 1rem 2.2rem;
+}
+body > ul:first-of-type a {
+color: var(--accent-dark);
+}
+
+details {
+border: 1px solid var(--border);
+border-radius: 6px;
+margin: 0.8rem 0;
+padding: 0;
+}
+summary {
+cursor: pointer;
+padding: 0.7rem 1rem;
+font-weight: 600;
+font-size: 0.95em;
+background: var(--bg-card);
+border-radius: 6px;
+list-style: none;
+}
+summary::-webkit-details-marker { display: none; }
+summary::before {
+content: "▸";
+display: inline-block;
+margin-right: 0.5rem;
+color: var(--accent);
+}
+details[open] summary::before {
+content: "▾";
+}
+details > *:not(summary) {
+padding: 0 1rem;
+}
+details > *:first-of-type:not(summary) {
+margin-top: 0.8rem;
+}
+details > *:last-child {
+margin-bottom: 0.8rem;
+}
+small {
+color: var(--muted);
+font-size: 0.85em;
+}
+ul, ol {
+padding-left: 1.5rem;
+}
+li {
+margin: 0.2rem 0;
+}
+</style>
+
+
+
+
+</head>
+
+<body>
+
+
+
+
+
+
+
+<div id="effets-de-la-réforme-de-la-taxe-dhabitation-sur-les-communes-françaises" class="section level1" align="center">
+<h1>Effets de la Réforme de la Taxe d’Habitation sur les communes
+françaises</h1>
+<p><a href="https://cran.r-project.org/bin/windows/base/old/"><img src="data:image/svg+xml;charset=utf-8;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MyIgaGVpZ2h0PSIyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJSOiA0LjUuMiI+PHRpdGxlPlI6IDQuNS4yPC90aXRsZT48ZyBzaGFwZS1yZW5kZXJpbmc9ImNyaXNwRWRnZXMiPjxyZWN0IHdpZHRoPSIzNCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzU1NSIvPjxyZWN0IHg9IjM0IiB3aWR0aD0iMzkiIGhlaWdodD0iMjAiIGZpbGw9IiM0NzU1NjkiLz48L2c+PGcgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlZlcmRhbmEsR2VuZXZhLERlamFWdSBTYW5zLHNhbnMtc2VyaWYiIHRleHQtcmVuZGVyaW5nPSJnZW9tZXRyaWNQcmVjaXNpb24iIGZvbnQtc2l6ZT0iMTEwIj48aW1hZ2UgeD0iNSIgeT0iMyIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiBocmVmPSJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUJtYVd4c1BTSjNhR2wwWlNJZ2NtOXNaVDBpYVcxbklpQjJhV1YzUW05NFBTSXdJREFnTWpRZ01qUWlJSGh0Ykc1elBTSm9kSFJ3T2k4dmQzZDNMbmN6TG05eVp5OHlNREF3TDNOMlp5SStQSFJwZEd4bFBsSThMM1JwZEd4bFBqeHdZWFJvSUdROUlrMHhNaUF5TGpjME5tTXROaTQyTWpjZ01DMHhNaUF6TGpVNU9TMHhNaUE0TGpBek55QXdJRE11T0RrM0lEUXVNVFEwSURjdU1UUTBJRGt1TmpRZ055NDRPRll4Tmk0eU5tTXRNaTQ1TWpRdExqa3hOUzAwTGpreU5TMHlMamMxTlMwMExqa3lOUzAwTGpnM055QXdMVE11TURNMUlEUXVNRGcwTFRVdU5EazBJRGt1TVRJdE5TNDBPVFFnTlM0d016Z2dNQ0E0TGpjMU55QXhMalk0TXlBNExqYzFOeUExTGpRNU5DQXdJREV1T1RjMkxTNDVPVGtnTXk0ek56a3RNaTQyTmpJZ05DNHlOekl1TURrdU1EWTJMakUzTkM0eE1qZ3VNalU0TGpJeE5pNHhOamt1TVRRNUxqSTFMak0yTXk0ek56SXVOVFEwSURJdU1USTRMVEV1TkRVZ015NDBOQzB6TGpRek55QXpMalEwTFRVdU5qTXhJREF0TkM0ME5DMDFMak0zTXkwNExqQXpPQzB4TWkwNExqQXpPSHB0TFRJdU1URXhJRFF1T1RsMk1UTXVOVEUyYkRRdU1Ea3pMUzR3TURJdExqQXdNaTAxTGpJNU1XZ3hMakZqTGpJeU5TQXdJQzR6TWpFdU1EWTJMalUwT1M0eU5TNHlOekl1TWpJdU56RTFMams0TWk0M01UVXVPVGd5YkRJdU1UWTBJRFF1TURZeklEUXVOakkzTFM0d01ESXRNaTQ0TmpRdE5DNDRNalp6TFM0d09EWXRMakU1TXkwdU1qWTFMUzR6T0ROaE1pNHlNaUF5TGpJeUlEQWdNREF0TGpVNE1pMHVOREUyWXkwdU5ESXlMUzR5TVRRdE1TNHhORGt0TGpRek5DMHhMakUwT1MwdU5ETTBjek11TlRjNExTNHlOalFnTXk0MU56Z3RNeTQ0TWpaak1DMHpMalUyTWkwekxqYzBOQzB6TGpZekxUTXVOelEwTFRNdU5qTjZiVFF1TVRJM0lESXVPVE5zTWk0ME56Z3VNREF5Y3pFdU1UUTVMUzR3TmpJZ01TNHhORGtnTVM0eE1qZGpNQ0F4TGpFMk5TMHhMakUwT1NBeExqRTNMVEV1TVRRNUlERXVNVGRvTFRJdU5EYzRlbTB4TGpjMU5DQTJMakV4T1dNdExqUTVOQzR3TkRrdE1TNHdNVEl1TURjNUxURXVOVFF1TURnNGRqRXVPREEzWVRFMkxqWXlNaUF4Tmk0Mk1qSWdNQ0F3TURJdU16Y3RMalEzTTJ3dExqUTNNUzB1T0RreGN5MHVNVEE0TFM0eE9ETXRMakkwT0MwdU16azBZeTB1TURNNUxTNHdOVFF0TGpBNExTNHdPVGd0TGpFeE1TMHVNVE0zZWlJdlBqd3ZjM1puUGc9PSIvPjx0ZXh0IHg9IjI2NSIgeT0iMTQwIiB0ZXh0TGVuZ3RoPSI3MCIgdHJhbnNmb3JtPSJzY2FsZSguMSkiPlI8L3RleHQ+PHRleHQgeD0iNTI1IiB5PSIxNDAiIHRleHRMZW5ndGg9IjI5MCIgdHJhbnNmb3JtPSJzY2FsZSguMSkiPjQuNS4yPC90ZXh0PjwvZz48L3N2Zz4=" alt="R" /></a> <a href><img src="data:image/svg+xml;charset=utf-8;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSIyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJzdGF0dXM6IGRvbmUiPjx0aXRsZT5zdGF0dXM6IGRvbmU8L3RpdGxlPjxnIHNoYXBlLXJlbmRlcmluZz0iY3Jpc3BFZGdlcyI+PHJlY3Qgd2lkdGg9IjQzIiBoZWlnaHQ9IjIwIiBmaWxsPSIjNTU1Ii8+PHJlY3QgeD0iNDMiIHdpZHRoPSIzNyIgaGVpZ2h0PSIyMCIgZmlsbD0iIzY0NzQ4YiIvPjwvZz48ZyBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iVmVyZGFuYSxHZW5ldmEsRGVqYVZ1IFNhbnMsc2Fucy1zZXJpZiIgdGV4dC1yZW5kZXJpbmc9Imdlb21ldHJpY1ByZWNpc2lvbiIgZm9udC1zaXplPSIxMTAiPjx0ZXh0IHg9IjIyNSIgeT0iMTQwIiB0ZXh0TGVuZ3RoPSIzMzAiIHRyYW5zZm9ybT0ic2NhbGUoLjEpIj5zdGF0dXM8L3RleHQ+PHRleHQgeD0iNjA1IiB5PSIxNDAiIHRleHRMZW5ndGg9IjI3MCIgdHJhbnNmb3JtPSJzY2FsZSguMSkiPmRvbmU8L3RleHQ+PC9nPjwvc3ZnPg==" alt="Status" /></a> <a href="https://data.economie.gouv.fr/explore/assets/impots-locaux-fichier-de-recensement-des-elements-dimposition-a-la-fiscalite-dir/"><img src="data:image/svg+xml;charset=utf-8;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSIyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJkYXRhOiBSRUkiPjx0aXRsZT5kYXRhOiBSRUk8L3RpdGxlPjxnIHNoYXBlLXJlbmRlcmluZz0iY3Jpc3BFZGdlcyI+PHJlY3Qgd2lkdGg9IjM1IiBoZWlnaHQ9IjIwIiBmaWxsPSIjNTU1Ii8+PHJlY3QgeD0iMzUiIHdpZHRoPSIyOSIgaGVpZ2h0PSIyMCIgZmlsbD0iIzQ3NTU2OSIvPjwvZz48ZyBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iVmVyZGFuYSxHZW5ldmEsRGVqYVZ1IFNhbnMsc2Fucy1zZXJpZiIgdGV4dC1yZW5kZXJpbmc9Imdlb21ldHJpY1ByZWNpc2lvbiIgZm9udC1zaXplPSIxMTAiPjx0ZXh0IHg9IjE4NSIgeT0iMTQwIiB0ZXh0TGVuZ3RoPSIyNTAiIHRyYW5zZm9ybT0ic2NhbGUoLjEpIj5kYXRhPC90ZXh0Pjx0ZXh0IHg9IjQ4NSIgeT0iMTQwIiB0ZXh0TGVuZ3RoPSIxOTAiIHRyYW5zZm9ybT0ic2NhbGUoLjEpIj5SRUk8L3RleHQ+PC9nPjwvc3ZnPg==" alt="REI" /></a> <a href="https://www.insee.fr/fr/statistiques"><img src="data:image/svg+xml;charset=utf-8;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSIyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJkYXRhOiBJTlNFRSI+PHRpdGxlPmRhdGE6IElOU0VFPC90aXRsZT48ZyBzaGFwZS1yZW5kZXJpbmc9ImNyaXNwRWRnZXMiPjxyZWN0IHdpZHRoPSIzNSIgaGVpZ2h0PSIyMCIgZmlsbD0iIzU1NSIvPjxyZWN0IHg9IjM1IiB3aWR0aD0iNDUiIGhlaWdodD0iMjAiIGZpbGw9IiM0NzU1NjkiLz48L2c+PGcgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlZlcmRhbmEsR2VuZXZhLERlamFWdSBTYW5zLHNhbnMtc2VyaWYiIHRleHQtcmVuZGVyaW5nPSJnZW9tZXRyaWNQcmVjaXNpb24iIGZvbnQtc2l6ZT0iMTEwIj48dGV4dCB4PSIxODUiIHk9IjE0MCIgdGV4dExlbmd0aD0iMjUwIiB0cmFuc2Zvcm09InNjYWxlKC4xKSI+ZGF0YTwvdGV4dD48dGV4dCB4PSI1NjUiIHk9IjE0MCIgdGV4dExlbmd0aD0iMzUwIiB0cmFuc2Zvcm09InNjYWxlKC4xKSI+SU5TRUU8L3RleHQ+PC9nPjwvc3ZnPg==" alt="INSEE" /></a> <a href><img src="data:image/svg+xml;charset=utf-8;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MCIgaGVpZ2h0PSIyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJkYXRhOiBFUENJIj48dGl0bGU+ZGF0YTogRVBDSTwvdGl0bGU+PGcgc2hhcGUtcmVuZGVyaW5nPSJjcmlzcEVkZ2VzIj48cmVjdCB3aWR0aD0iMzUiIGhlaWdodD0iMjAiIGZpbGw9IiM1NTUiLz48cmVjdCB4PSIzNSIgd2lkdGg9IjM1IiBoZWlnaHQ9IjIwIiBmaWxsPSIjNDc1NTY5Ii8+PC9nPjxnIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJWZXJkYW5hLEdlbmV2YSxEZWphVnUgU2FucyxzYW5zLXNlcmlmIiB0ZXh0LXJlbmRlcmluZz0iZ2VvbWV0cmljUHJlY2lzaW9uIiBmb250LXNpemU9IjExMCI+PHRleHQgeD0iMTg1IiB5PSIxNDAiIHRleHRMZW5ndGg9IjI1MCIgdHJhbnNmb3JtPSJzY2FsZSguMSkiPmRhdGE8L3RleHQ+PHRleHQgeD0iNTE1IiB5PSIxNDAiIHRleHRMZW5ndGg9IjI1MCIgdHJhbnNmb3JtPSJzY2FsZSguMSkiPkVQQ0k8L3RleHQ+PC9nPjwvc3ZnPg==" alt="EPCI" /></a></p>
+<p>Stage de recherche avril-août 2026 — CREST, supervision par
+Emmanuelle Taugourdeau</p>
+</div>
+<hr />
+<div id="table-des-matières" class="section level2">
+<h2>Table des matières</h2>
+<ul>
+<li><a href="#présentation">Présentation</a></li>
+<li><a href="#structure-du-projet">Structure du projet</a></li>
+<li><a href="#prérequis-et-données">Prérequis et données</a></li>
+<li><a href="#exécution">Exécution</a></li>
+<li><a href="#documentation-des-scripts">Documentation des scripts</a>
+<ul>
+<li><a href="#construction-de-la-base">Construction de la base</a>
+<ul>
+<li><a href="#mouvements-communes">Mouvements communes</a></li>
+<li><a href="#données-rei">Données REI</a></li>
+<li><a href="#données-insee">Données INSEE</a></li>
+<li><a href="#panel-final">Panel final</a></li>
+<li><a href="#panel-danalyse">Panel d’analyse</a></li>
+</ul></li>
+<li><a href="#statistiques-descriptives">Statistiques
+descriptives</a></li>
+<li><a href="#analyse-et-régressions">Analyse et régressions</a></li>
+</ul></li>
+<li><a href="#correspondance-avec-le-mémoire">Correspondance avec le
+mémoire</a></li>
+<li><a href="#citation-et-licence">Citation et licence</a></li>
+</ul>
+<hr />
+</div>
+<div id="présentation" class="section level2">
+<h2>Présentation</h2>
+<p>Ce fichier README a été généré le 07-12-2026 (dernière mise à jour)
+par Cloé Penasse (<a href="mailto:penassecloe21@gmail.com" class="email">penassecloe21@gmail.com</a>).</p>
+<p>Ce dépôt contient l’ensemble du travail mené pour étudier les effets
+de la réforme de la taxe d’habitation (TH) sur les communes françaises :
+de la construction du panel communal <strong>2014—2025</strong>
+jusqu’aux analyses économétriques.</p>
+<p>L’analyse mobilise les données <strong>REI</strong> (Recensement des
+Éléments d’Imposition), des <strong>covariables INSEE</strong>
+(population, revenus médian…), la base <strong>INSEE
+“v_mvt_commune_2025”</strong> pour la documentation des mouvements des
+communes et la base <strong>“EIMC_CHANGE_2000_2024”</strong> proposée
+par <strong>Clémence Tricaud</strong> pour la documentation des
+mouvements EPCI.</p>
+</div>
+<div id="structure-du-projet" class="section level2">
+<h2>Structure du projet</h2>
+<p><strong>Arborescence des dossiers</strong></p>
+<pre><code>reforme-taxe-habitation/
+├── docs/                     # documentation complémentaire (non-matchs REI, commentaires mod32)
+├── script/
+│   ├── data_construction/    # construction de la base (scripts 1 à 9)
+│   ├── stat_des/             # statistiques descriptives
+│   └── analyse/              # régressions
+├── data/                     # NON inclus dans le dépôt GitHub
+│   ├── raw/                  # à télécharger sur Zenodo (data_raw.zip)
+│   ├── intermediate/         # généré par les scripts (ou Zenodo, voir Exécution)
+│   └── final/                # généré par les scripts, ou à télécharger sur Zenodo
+└── output/                   # généré par les scripts</code></pre>
+</div>
+<div id="prérequis-et-données" class="section level2">
+<h2>Prérequis et données</h2>
+<ul>
+<li>R 4.5.2 et RStudio (ouvrir le projet
+<code>reforme-taxe-habitation.Rproj</code>, les chemins sont gérés par
+<code>here</code>)</li>
+<li>Packages :</li>
+</ul>
+<pre class="r"><code>install.packages(c(
+  # construction de la base
+  &quot;arrow&quot;, &quot;data.table&quot;, &quot;here&quot;, &quot;readxl&quot;, &quot;stringi&quot;, &quot;openxlsx&quot;,
+  # statistiques descriptives
+  &quot;ggplot2&quot;, &quot;ggnewscale&quot;, &quot;scales&quot;, &quot;corrplot&quot;, &quot;gridExtra&quot;, &quot;sf&quot;, &quot;dplyr&quot;,
+  &quot;knitr&quot;, &quot;kableExtra&quot;, &quot;patchwork&quot;, &quot;rnaturalearth&quot;, &quot;rnaturalearthdata&quot;, &quot;ggrepel&quot;,
+  # analyse
+  &quot;fixest&quot;, &quot;car&quot;, &quot;stargazer&quot;, &quot;broom&quot;, &quot;stringr&quot;
+))</code></pre>
+<p>Toutes les données utilisées sont archivées sur Zenodo : [DOI].</p>
+<ul>
+<li><code>data_raw.zip</code> : données sources (REI déjà converties en
+csv, INSEE, mouvements communaux). Dézipper à la racine du projet → crée
+<code>data/raw/</code>.</li>
+<li><code>data_built.zip</code> : données construites par le pipeline —
+<code>data/final/panel_final.parquet</code>,
+<code>data/final/panel_analyse.parquet</code>,
+<code>data/intermediate/cov_geo14.parquet</code>,
+<code>data/intermediate/communes_redistrictees.rds</code>. Dézipper à la
+racine du projet → place les fichiers dans les bons dossiers.</li>
+</ul>
+<blockquote>
+<p><strong>Extensions de fichiers.</strong> Dans ce README, les fichiers
+sont désignés avec leur extension (<code>.parquet</code>,
+<code>.rds</code>) pour indiquer leur format. Les scripts les
+enregistrent et les lisent cependant <strong>sans extension</strong>
+(ex. <code>data/final/panel_final</code>). Les fichiers de
+<code>data_built.zip</code> sont fournis sous ces mêmes noms, sans
+extension, afin d’être lus directement par les scripts.</p>
+</blockquote>
+<p><strong>Sources originales</strong> (pour mettre à jour les données)
+:</p>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Donnée</th>
+<th>Producteur</th>
+<th>Lien</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>REI 2014–2025</td>
+<td>DGFiP</td>
+<td><a href="https://data.economie.gouv.fr/explore/assets/impots-locaux-fichier-de-recensement-des-elements-dimposition-a-la-fiscalite-dir/">data.economie.gouv.fr</a></td>
+</tr>
+<tr class="even">
+<td>Mouvements des communes (<code>v_mvt_commune_2025.csv</code>)</td>
+<td>INSEE (Code officiel géographique 2025)</td>
+<td><a href="https://www.insee.fr/fr/information/8377162">insee.fr</a></td>
+</tr>
+<tr class="odd">
+<td>Covariables communales</td>
+<td>INSEE</td>
+<td><a href="https://www.insee.fr/fr/statistiques">insee.fr</a></td>
+</tr>
+<tr class="even">
+<td>Mouvements EPCI (EIMC)</td>
+<td>Clémence Tricaud</td>
+<td>sur demande</td>
+</tr>
+</tbody>
+</table>
+<p>Pour ajouter une nouvelle année REI depuis la source, la conversion
+xlsx → csv se fait avec la macro
+<code>script/data_construction/ConvertirXlsxEnCsv.bas</code> (Excel,
+Windows). Les chemins des fichiers sont écrits en dur dans la macro :
+les adapter à sa propre machine avant usage.</p>
+</div>
+<div id="exécution" class="section level2">
+<h2>Exécution</h2>
+<p><strong>Option A — reproduire les résultats (rapide)</strong> :
+télécharger <code>data_built.zip</code> sur Zenodo, le dézipper à la
+racine du projet, puis lancer les scripts de
+<code>script/stat_des/</code> et <code>script/analyse/</code>. Pour
+<code>build_stats_mod32.R</code>, il faut aussi
+<code>data_raw.zip</code>.</p>
+<p><strong>Option B — reconstruire toute la base</strong> : télécharger
+<code>data_raw.zip</code> sur Zenodo et le dézipper à la racine du
+projet (crée <code>data/raw/</code>, fichiers REI déjà convertis en
+csv), puis lancer dans l’ordre :</p>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ordre</th>
+<th>Script</th>
+<th>Sortie principale</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><code>build_communes_redistrictees.R</code></td>
+<td><code>communes_redistrictees.rds</code></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><code>build_inventaire_variables_rei.R</code></td>
+<td><code>inventaire_variables_rei.rds</code></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><code>build_mapping_rei.R</code></td>
+<td><code>mapping_rei.rds</code></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><code>convert_rei_to_parquet.R</code></td>
+<td><code>REI_{année}.parquet</code></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><code>build_panel_rei.R</code></td>
+<td><code>panel_rei.parquet</code></td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td><code>build_covariates.R</code></td>
+<td><code>cov_geo14.parquet</code>, <code>cov_geo20.parquet</code></td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td><code>build_panel_final.R</code></td>
+<td><code>panel_final.parquet</code></td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td><code>build_panel_analyse.R</code></td>
+<td><code>panel_analyse.parquet</code></td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td><code>build_mvtepci_reel.R</code></td>
+<td><code>panel_analyse.parquet</code> (enrichi de
+<code>mvtepci_reel</code>)</td>
+</tr>
+</tbody>
+</table>
+<p>Remarques :</p>
+<ul>
+<li>Les scripts 2 et 3 sont des diagnostics (inventaire des ruptures de
+série REI) : leurs sorties ne sont utilisées par aucun autre script, ils
+peuvent être sautés.</li>
+<li>Les scripts 8 et 9 doivent être lancés dans cet ordre : le script 9
+réécrit <code>panel_analyse</code>. Relancer le script 8 seul supprime
+<code>mvtepci_reel</code> et empêche les scripts d’analyse de
+tourner.</li>
+<li>Les scripts 4 et 5 traitent les années dans un <code>tryCatch</code>
+: en cas d’erreur sur une année, un message <code>ERREUR</code>
+s’affiche et le script continue. Vérifier qu’aucun message de ce type
+n’apparaît.</li>
+</ul>
+</div>
+<div id="documentation-des-scripts" class="section level2">
+<h2>Documentation des scripts</h2>
+<div id="construction-de-la-base" class="section level3">
+<h3>Construction de la base</h3>
+<p>Vue d’ensemble des scripts du pipeline, dans leur ordre d’exécution.
+Le détail méthodologique complet de chacun est dans les sous-sections
+ci-dessous.</p>
+<div id="mouvements-communes" class="section level4">
+<h4>Mouvements communes</h4>
+<details>
+<summary>
+<b>Script 1 — <code>build_communes_redistrictees.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : Produit la liste des communes ayant connu
+un mouvement entre 2014 et 2025 (créations, rétablissements, fusions,
+changements de département), à partir du fichier officiel des mouvements
+communaux de l’INSEE. Corse et DOM exclus.</p>
+<p><strong>Entrées</strong> : <code>v_mvt_commune_2025.csv</code>
+(INSEE) <br> <strong>Sortie</strong> :
+<code>communes_redistrictees.rds</code> 2 848 obs x 5 variables <br>
+<strong>Packages</strong> : <code>data.table</code>,
+<code>here</code></p>
+<p><strong>Résultat</strong> : 2 848 communes redistrictées sur
+2014-2025.</p>
+<p><strong>Pourquoi ces <code>mod</code> ?</strong> Chaque mouvement est
+identifié par un code <code>mod</code> dans le fichier INSEE. Seuls les
+mouvements pertinents pour le redécoupage communal sont gardés :<br> -
+<code>20</code> création, <code>21</code> rétablissement<br> -
+<code>30</code> suppression<br> - <code>31</code> fusion simple<br> -
+<code>32</code> commune nouvelle (équivalent à une fusion simple, mais
+com conserve son identité locale (com déléguée) - perd quand même son
+autonomie fiscale)<br> - <code>33</code> fusion association (commune
+principale + commune(s) associée(s))<br> - <code>34</code> fusion
+association devenue fusion simple (supprime le statut de “commune
+associée” des anciennes communes, entraînant la suppression de leur
+idcom)<br> - <code>41</code> changement de département (donc changement
+d’idcom)</p>
+<p><strong>Traitement</strong> :<br> <strong>1.</strong> Transformation
+de <code>date_eff</code> (date effective du mouvement) en date,
+extraction de l’année (<code>year</code>), filtre sur 2014-2025.<br>
+<strong>2.</strong> Filtre sur les <code>mod</code> pertinents listés
+ci-dessus.<br> <strong>3.</strong> Pour les créations et rétablissements
+(<code>mod</code> 20/21) : uniformisation sur
+<code>com_ap</code>/<code>libelle_ap</code> (code et libellé après
+mouvement), stockés sous <code>com_av</code>/<code>libelle_av</code>
+pour être cohérent avec les autres <code>mod</code>.<br>
+<strong>4.</strong> Exclusion Corse (<code>2A</code>, <code>2B</code>)
+et DOM (<code>97</code>) via le préfixe départemental de
+<code>com_av</code>.<br> <strong>5.</strong> Une observation par code
+INSEE : la première occurrence rencontrée est conservée (le fichier
+source étant ordonné chronologiquement, il s’agit du mouvement le plus
+ancien).</p>
+<p><strong>Colonnes en sortie</strong>
+(<code>communes_redistrictees.rds</code>) : <code>code_insee</code>,
+<code>libelle</code>, <code>year</code>, <code>date_eff</code>,
+<code>mod</code></p>
+</details>
+</div>
+<div id="données-rei" class="section level4">
+<h4>Données REI</h4>
+<details>
+<summary>
+<b>Script 2 — <code>build_inventaire_variables_rei.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : Extrait le code et le libellé de chaque
+variable, pour chaque année (2014—2025), à partir des fichiers trace
+REI. Ces informations servent à identifier et comprendre les ruptures de
+série du fichier REI.</p>
+<p><strong>Entrées</strong> : fichiers trace REI (2014—2025), noms et
+colonnes variables selon l’année (ex: <code>REI_2014.xlsx</code> cols
+A/B, <code>trace_rei_complet_2017.xlsx</code> cols B/D,
+<code>TRACE_REI_2021.xlsx</code>…) <br> <strong>Sortie</strong>
+:<code>inventaire_variables_rei.rds</code> 12 022 obs x 3 variables <br>
+<strong>Packages</strong> :
+<code>readxl</code>,<code>data.table</code>,<code>stringi</code>,
+<code>here</code><br></p>
+<p><strong>Pourquoi les fichiers trace ?</strong> Ils contiennent
+suffisamment d’informations (code, libellé, année) pour faire le mapping
+nécessaire, sans avoir à charger les fichiers REI complets (beaucoup
+plus lourds).</p>
+<p><strong>Traitement</strong> : construction du chemin par année
+(certains dossiers extraits en double, géré via <code>extra_dir</code>)
+→ import des 2 colonnes utiles à l’import (position variable selon
+l’année) via <code>read_excel</code> → années manquantes ignorées
+(<code>INTROUVABLE</code>, script continue) → nettoyage des
+codes/libellés (majuscules, espaces homogènes) via
+<code>clean_code()</code> → sauvegarde en <code>.rds</code> pour
+accélérer les étapes suivantes.</p>
+<p><strong>Colonnes en sortie</strong>
+(<code>inventaire_variables_rei.rds</code>) : <code>code</code>,
+<code>libelle</code>, <code>annee</code></p>
+</details>
+<details>
+<summary>
+<b>Script 3 — <code>build_mapping_rei.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : Construit la table des non-matchs à
+partir de l’inventaire des variables REI, afin d’identifier les ruptures
+de séries.</p>
+<p><strong>Entrée</strong> : <code>inventaire_variables_rei.rds</code>
+<br> <strong>Sortie</strong> :<code>mapping_rei.rds</code> <br>
+<strong>Packages</strong> : <code>data.table</code>, <code>here</code>
+<br></p>
+<p><strong>Résultat</strong> : 1100 MATCH · 452 ONLY_OTHER · 4 ONLY_2023
+· 27 variables avec rupture dans le temps</p>
+<p><strong>Traitement</strong> : <em>comparaison de présence</em> entre
+l’année 2023 (référence, récente et stable) et le reste des années, par
+variable (<code>by = code</code>) : <br> - Création et classement par
+statut : <code>MATCH</code>,
+<code>ONLY_2023</code>,<code>ONLY_OTHER</code> <br> - Récupération de
+<code>first_year</code>,
+<code>last_year</code>,<code>libelle_last</code>, détection des ruptures
+temporelles <br> - Thématisation par mots-clés (<code>TVA</code>,
+<code>TSE</code>, <code>ZFU|ZRU|CFE</code>, <code>GEMAPI</code>,
+<code>CVAE</code>, <code>TH</code>, <code>AUTRES</code>) <br> -
+Conservation des seules lignes non appariées : <code>ONLY_2023</code>,
+<code>ONLY_OTHER</code><br></p>
+<p>2023 est choisie comme référence car récente et stable, ce qui
+accélère le traitement. Cette stratégie peut manquer des changements
+annulés entre deux dates intermédiaires, mais comme les
+non-correspondances REI sont surtout liées à des réformes fiscales
+durables, ce risque reste limité au regard du gain de temps.</p>
+<p><strong>Colonnes en sortie</strong> (<code>mapping_rei.rds</code>) :
+<code>code</code>, <code>libelle_last</code>, <code>statut</code>,
+<code>theme</code>, <code>first_year</code>, <code>last_year</code>,
+<code>has_break</code>, <code>years_breaks</code></p>
+<p>Les causes des non-matchs ont fait l’objet d’une investigation
+manuelle (notices REI + recherche documentaire). Seuls quelques
+non-matchs (renommages) ont nécessité une correction directe dans le
+panel ; l’immense majorité s’explique par des réformes fiscales (TH,
+CVAE, restructuration REI…) — voir
+<code>docs/documentation_nonmatchs_REI.xlsx</code> pour le détail
+complet.</p>
+</details>
+<details>
+<summary>
+<b>Script 4 — <code>convert_rei_to_parquet.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : Convertit les fichiers REI bruts (CSV,
+2014—2025) en Parquet, un fichier par année, pour limiter la
+consommation de RAM sur le reste du pipeline.</p>
+<p><strong>Entrées</strong> : <code>REI_{année}.csv</code>
+(2014—2025)<br> <strong>Sortie</strong> :
+<code>REI_{année}.parquet</code> <br> <strong>Packages</strong> :
+<code>arrow</code>, <code>data.table</code>, <code>readxl</code>,
+<code>here</code><br></p>
+<p><strong>Pourquoi Parquet ?</strong> Le projet est mené sur une
+machine à RAM limitée, ce qui impose un code efficace en mémoire. Les
+fichiers REI (CSV) sont donc convertis en Parquet (package arrow), qui
+offre : compression binaire, lecture rapide (stockage en colonnes, accès
+direct aux colonnes utiles sans tout scanner contrairement au CSV),
+interopérabilité (R, Python, Java) et auto-description (métadonnées
+intégrées). <br> Inconvénient : un fichier Parquet ne s’ouvre pas avec
+Excel/LibreOffice et n’est pas modifiable manuellement.</p>
+<p><strong>Traitement</strong> : <br> - Import de chaque CSV annuel avec
+<code>fread()</code>. <br> - Cas particulier 2019-2022 : les en-têtes du
+CSV ne sont pas directement exploitables (codes tronqués/dupliqués côté
+export Excel). Les vrais codes de variable sont donc récupérés depuis un
+fichier TRACE <code>.xlsx</code> dédié à ces 4 années, mis en
+minuscules, puis réinjectés comme noms de colonnes
+(<code>setnames</code>) — avec un contrôle de cohérence
+(<code>ncol(dt) == length(codes)</code>) qui signale tout écart au lieu
+de planter silencieusement. Pour les 8 autres années, les en-têtes du
+CSV sont simplement passés en minuscules (<code>tolower</code>). <br> -
+Export en Parquet avec <code>write_parquet()</code>. <br> - Libération
+mémoire après chaque année (<code>rm(dt); gc(verbose = FALSE)</code>).
+<br> - Les années déjà converties sont sautées (<code>skip</code>) au
+relancement du script, sauf les 4 années à mapping TRACE (2019-2022) qui
+sont toujours retraitées. <br></p>
+<p><strong>Gain observé (REI_2021)</strong> : 111 Mo (CSV) → 23 Mo
+(Parquet)</p>
+<p><strong>Colonnes en sortie</strong>
+(<code>REI_{année}.parquet</code>) : variables en minuscules REI brutes
+de l’année</p>
+</details>
+<details>
+<summary>
+<b>Script 5 — <code>build_panel_rei.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : Ce script harmonise et nettoie (en
+utilisant nos 2 analyses précédentes : sur les variables à renommer et
+les communes à drop car rupture de séries) les fichiers
+<code>REI_{année}.parquet</code> puis crée le panel REI.</p>
+<p><strong>Entrées</strong> : <code>REI_{année}.parquet</code>,
+<code>communes_redistrictees.rds</code> <br> <strong>Sorties</strong> :
+<code>panel_rei_brut.parquet</code> (intermédiaire),
+<code>panel_rei.parquet</code> 419 835 obs x 1 549 variables <br>
+<strong>Packages</strong> : <code>arrow</code>, <code>data.table</code>,
+<code>here</code> <br></p>
+<p><strong>Résultat</strong> :<br> - <code>panel_rei</code> : 36 193
+communes uniques<br> - Communes redistrictées (référentiel) : 2 848 ;
+retrouvées dans le panel : 2 675<br> - Communes gardées : 33 518</p>
+<p><strong>Traitement</strong> : <br> <strong>1. Lecture et
+standardisation, année par année</strong> : suppression des colonnes
+dupliquées identiques, <code>idcom</code> complété à 5 caractères par
+des zéros à gauche, toutes les variables converties en
+<code>character</code> pour éviter les conflits de types entre années
+<br> <strong>2. Assemblage</strong> : empilement des années via
+<code>rbindlist(fill = TRUE, use.names = TRUE)</code> <br> <strong>3.
+Sauvegarde du panel</strong> en parquet
+(<code>panel_rei_brut.parquet</code>) <br></p>
+<p><strong>4. Identification des communes à supprimer</strong> :
+création de la colonne <code>redistrictee</code> (0/1) à partir du
+référentiel <code>communes_redistrictees</code> <br> <strong>5.
+Renommages</strong> issus de l’analyse des non-matchs
+(<code>documentation_nonmatchs_REI.xlsx</code>) : <br> - Famille
+<strong>ZT → CV → QV</strong> (<code>WC12</code>, <code>WE12</code>,
+<code>WR12</code>, <code>WD12</code>) — fusion via
+<code>fcoalesce()</code>, conservation du nom le plus récent <br> -
+Famille <strong>CMA</strong> (<code>CMDFREG</code>
+→<code>CMAFRDFREG</code>, <code>CMDFRGE</code> →
+<code>CMAFRDFRGE</code>)<br> <strong>6. Filtre Corse, DROM-COM et
+St-martin mal codé</strong> : supprime les communes dont le préfixe
+départemental (2 premiers caractères de idcom via <code>substr</code>)
+est “2A”, “2B” ou “97”, ainsi que les deux codes idcom “09777” et
+“09788” (Saint-Martin mal renseigné sous le département Ariège dans la
+source REI)<br> <strong>7. Sauvegarde du panel</strong> en parquet
+(<code>panel_rei.parquet</code>)</p>
+<p><strong>Colonnes en sortie</strong> : <br> -
+<code>panel_rei_brut.parquet</code> (étape1&amp;2) : <code>idcom</code>,
+<code>annee</code> + toutes les variables REI brutes (en
+<code>character</code>) <br> - <code>panel_rei.parquet</code>
+(étape3&amp;4&amp;5) : <code>idcom</code>, <code>annee</code>,
+<code>redistrictee</code> (0/1) + variables REI (renommages harmonisés
+inclus)</p>
+</details>
+</div>
+<div id="données-insee" class="section level4">
+<h4>Données INSEE</h4>
+<details>
+<summary>
+<b>Script 6 — <code>build_covariates.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : Construit les covariables communales
+(population, ménages, revenus/pauvreté, logement, tourisme, chômage) à
+partir de plusieurs sources INSEE, harmonisées sur deux géographies de
+référence : 01/01/2014 et 01/01/2020, pour respecter les millésimes de
+chaque source.</p>
+<p><strong>Entrées</strong> : 11 fichiers sources INSEE (population,
+ménages, Filosofi, logement, tourisme, chômage),
+<code>communes_redistrictees.rds</code> <br> <strong>Sorties</strong> :
+<code>cov_geo14.parquet</code>, <code>cov_geo20.parquet</code> <br>
+<strong>Packages</strong> : <code>readxl</code>,
+<code>data.table</code>, <code>arrow</code>, <code>here</code></p>
+<p><strong>Fonctions utilitaires</strong> :</p>
+<table>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Fonction</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>read_xls_insee()</code></td>
+<td>Lecture standardisée des fichiers Excel INSEE (en-têtes ligne 6,
+<code>skip = 5</code>)</td>
+</tr>
+<tr class="even">
+<td><code>pad_idcom()</code></td>
+<td>Code commune trimé, complété à 5 caractères par des zéros à
+gauche</td>
+</tr>
+<tr class="odd">
+<td><code>pct(num, den)</code></td>
+<td>Pourcentage avec gestion des cas limites (<code>NA</code> si
+dénominateur <code>NA</code>, <code>0</code> si nul)</td>
+</tr>
+<tr class="even">
+<td><code>fix_dec()</code></td>
+<td>Conversion décimale virgule → point (fichiers INSEE 2020)</td>
+</tr>
+<tr class="odd">
+<td><code>is_corse_dom()</code></td>
+<td>Identifie Corse (<code>2A</code>/<code>2B</code>) et DOM
+(<code>971</code>—<code>976</code>) pour les supprimer</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Traitement</strong> : <br> 1. <strong>Lecture et
+standardisation</strong> de <code>idcom</code>
+(<code>pad_idcom()</code>) pour chaque source, par millésime<br> 2.
+<strong>Variables dérivées</strong> — pourcentages (<code>pct()</code>)
+pour population/ménages/logement, conversion décimale
+(<code>fix_dec()</code>) pour Filosofi 2020<br> 3.
+<strong>Chômage</strong> — moyenne trimestrielle par département (détail
+ci-dessous), distribuée à chaque commune via le préfixe de
+<code>idcom</code><br> 4. <strong>Fusion des tables</strong> par
+<code>idcom</code> (<code>Reduce(merge, ...)</code>, jointure complète)
+— une pour la géographie 2014, une pour la géographie 2020 (détail
+ci-dessous)<br> 5. <strong>Ajout de <code>redistrictee</code></strong>
+(0/1) à partir de <code>communes_redistrictees</code> <br> 6.
+<strong>Filtre géographique</strong> Corse/DOM
+(<code>is_corse_dom()</code>), harmonisé avec <code>panel_rei</code><br>
+7. <strong>Sauvegarde</strong> des deux tables en parquet<br></p>
+<p><strong>Résultat</strong> :<br> - <code>cov_geo14</code> : 36 237
+communes × 39 variables<br> - <code>cov_geo20</code> : 34 524 communes ×
+39 variables<br></p>
+<p><strong>Colonnes en sortie</strong> :</p>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Thème</th>
+<th>Suffixe</th>
+<th>Variables</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Population &amp; âge</td>
+<td><code>_12</code>/<code>_17</code></td>
+<td><code>pop_tot</code>, <code>pop_0014</code>, <code>pop_1529</code>,
+<code>pop_3044</code>, <code>pop_4559</code>, <code>pop_6074</code>,
+<code>pop_7589</code>, <code>pop_90p</code> + <code>pct_</code> par
+tranche</td>
+</tr>
+<tr class="even">
+<td>Ménages &amp; familles</td>
+<td><code>_12</code>/<code>_17</code></td>
+<td><code>nb_men</code>, <code>men_seul</code>,
+<code>men_coupsenf</code>, <code>men_coupaenf</code>,
+<code>men_mono</code> + <code>pct_</code> par catégorie</td>
+</tr>
+<tr class="odd">
+<td>Filosofi</td>
+<td><code>_13</code>/<code>_20</code></td>
+<td><code>med_nv</code></td>
+</tr>
+<tr class="even">
+<td>Logement</td>
+<td><code>_12</code>/<code>_17</code></td>
+<td><code>nb_log</code>, <code>nb_rp</code>, <code>nb_rs</code>,
+<code>nb_vac</code>, <code>pct_rp</code>, <code>pct_rs</code>,
+<code>pct_vac</code></td>
+</tr>
+<tr class="odd">
+<td>Tourisme</td>
+<td><code>_15</code>/<code>_20</code></td>
+<td><code>nb_hotel</code>, <code>nb_ch_hotel</code>,
+<code>nb_camping</code>, <code>nb_emp_camp</code></td>
+</tr>
+<tr class="even">
+<td>Chômage</td>
+<td><code>_12</code>/<code>_17</code></td>
+<td><code>txcho</code></td>
+</tr>
+<tr class="odd">
+<td>—</td>
+<td>—</td>
+<td><code>redistrictee</code> (0/1)</td>
+</tr>
+</tbody>
+</table>
+</details>
+</div>
+<div id="panel-final" class="section level4">
+<h4>Panel final</h4>
+<details>
+<summary>
+<b>Script 7 — <code>build_panel_final.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : Fusionne le panel fiscal
+(<code>panel_rei</code>) et les covariables communales
+(<code>cov_geo14</code>), résout les écarts de périmètre entre les deux
+tables, exclut les grandes villes et les communes mortes, puis construit
+les variables d’intérêt (taux de TH et de TF harmonisés) pour obtenir le
+panel final utilisé dans l’analyse.<br></p>
+<p><strong>Entrées</strong> : <code>panel_rei.parquet</code> (419 835
+obs × 1 549 variables), <code>cov_geo14.parquet</code> (36 237 communes
+× 39 variables)<br> <strong>Sorties</strong> :
+<code>panel_final.parquet</code><br> <strong>Packages</strong> :
+<code>here</code>, <code>arrow</code>, <code>data.table</code><br></p>
+<p><strong>Fonctions utilitaires</strong> :<br> -
+<code>is_plm_arrdt()</code> : Identifie les codes d’arrondissement de
+Paris/Lyon/Marseille (<code>751xx</code>, <code>693xx</code>,
+<code>132xx</code>) publiés par l’INSEE/Filosofi en plus du code de la
+ville globale<br></p>
+<p><strong>Traitement</strong> :<br> 1. <strong>Diagnostic des écarts de
+périmètre</strong> — comparaison des <code>idcom</code> entre
+<code>panel_rei</code> et <code>cov_geo14</code>
+(<code>setdiff()</code>)<br> 2. <strong>Résolution des écarts</strong>
+(3 cas structurels, détail ci-dessous)<br> 3. <strong>Fusion</strong> —
+jointure interne <code>panel_rei</code> × <code>cov_geo14</code> par
+<code>idcom</code>, contrôles qualité (obs/commune, doublons
+<code>idcom</code>×<code>annee</code>, format <code>idcom</code>)<br> 4.
+<strong>Filtres additionnels</strong> — exclusion des grandes villes
+(<code>pop_tot_12 ≥ 100 000</code>, 39 communes) et des 6 communes
+mortes de la Meuse (secteur Verdun, 0 habitant depuis 1918)<br> 5.
+<strong>Création des variables d’intérêt</strong> — taux de TH et de TF
+harmonisés (détail ci-dessous)<br> 6. <strong>Sauvegarde</strong> du
+panel final en parquet<br></p>
+<details>
+<summary>
+Détail étape 2 — résolution des écarts de périmètre
+</summary>
+<table>
+<colgroup>
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Cas</th>
+<th>Table</th>
+<th>Action</th>
+<th>Raison</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Arrondissements PLM</td>
+<td><code>cov_geo14</code></td>
+<td>Exclus (<code>is_plm_arrdt()</code>)</td>
+<td>Filosofi publie par arrondissement, la fiscalité REI par ville
+globale</td>
+</tr>
+<tr class="even">
+<td>55138, 76601</td>
+<td><code>panel_rei</code></td>
+<td>Exclues</td>
+<td>Communes rétablies, absentes des covariables millésime
+2012/2013</td>
+</tr>
+<tr class="odd">
+<td>09304 (Suzan)</td>
+<td><code>cov_geo14</code></td>
+<td>Exclue</td>
+<td>Fiscalité rattachée à La Bastide-de-Sérou (09042), sans cadastre
+propre</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details>
+<summary>
+Détail étape 5 — création des variables d’intérêt
+</summary>
+<p><strong>Taxe d’habitation (TH)</strong></p>
+<ul>
+<li><code>th_com_vote = fcoalesce(h12vote, h12)</code> — bascule taux
+voté (disponible à partir de 2019, post-réforme) / taux net (avant
+2019)</li>
+<li><code>th_epci_vote = fcoalesce(h32vote, h32)</code></li>
+<li><code>bloc_vote = th_com_vote + th_epci_vote</code></li>
+<li>Ruptures de série à connaître : 2018 (début dégrèvement progressif
+RP), 2020–2022 (gel légal des taux, LFI), 2023 (suppression totale TH
+sur les résidences principales)</li>
+</ul>
+<p><strong>Taxe foncière sur le bâti (TF)</strong></p>
+<ul>
+<li><code>tf_com_vote = fcoalesce(e12vote, e12)</code> —
+<strong>brut</strong>, pollué à partir de 2021 par le transfert de la
+part départementale aux communes (LFI 2020, art. 16)</li>
+<li><code>tf_com_vote_net</code> — neutralisé du transfert via
+<code>e42</code> (taux départemental officiel, disponible dans le REI
+jusqu’en 2020) : <code>tf_com_vote - e42_2020</code> à partir de 2021,
+<code>tf_com_vote</code> sinon. Validation croisée : approximation par
+effets fixes départementaux, écart moyen de 0.001 point avec
+<code>e42</code></li>
+<li><code>tf_epci_vote = fcoalesce(e32vote, e32)</code> — non affecté
+par le transfert</li>
+<li><code>bloc_vote_tf_brut = tf_com_vote + tf_epci_vote</code>
+(conservé uniquement pour documenter le saut de 2021)</li>
+<li><code>bloc_vote_tf = tf_com_vote_net + tf_epci_vote</code> —
+<strong>variable utilisée dans toutes les analyses de
+dynamique</strong></li>
+<li><code>e42_2020</code> : valeur de <code>e42</code> en 2020, reportée
+par commune (variable technique intermédiaire)</li>
+</ul>
+</details>
+<p><strong>Résultat</strong> :<br> - <code>panel_final</code> : 419 276
+obs × 1 597 variables<br> - 36 146 communes uniques<br> -
+<code>redistrictee</code> : 33 474 (= 0), 2 672 (= 1), 0
+<code>NA</code><br></p>
+<p><strong>Colonnes en sortie</strong> :<br> - <code>panel_rei</code> :
+fiscalité REI harmonisée + <code>redistrictee</code><br> -
+<code>cov_geo14</code> : covariables communales (cf. Script 6)<br> -
+Ajoutées ici : <code>th_com_vote</code>, <code>th_epci_vote</code>,
+<code>bloc_vote</code>, <code>tf_com_vote</code>,
+<code>tf_com_vote_net</code>, <code>tf_epci_vote</code>,
+<code>bloc_vote_tf_brut</code>, <code>bloc_vote_tf</code>,
+<code>e42_2020</code><br></p>
+</details>
+</div>
+<div id="panel-danalyse" class="section level4">
+<h4>Panel d’analyse</h4>
+<details>
+<summary>
+<b>Script 8 — <code>build_panel_analyse.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : version allégée de
+<code>panel_final</code>, restreinte aux communes sans mouvement
+communal (<code>redistrictee == 0</code>), aux années 2014-2024 et aux
+colonnes utiles à l’analyse.</p>
+<p><strong>Entrée</strong> : <code>panel_final.parquet</code> <br>
+<strong>Sortie</strong> : <code>panel_analyse.parquet</code> <br>
+<strong>Packages</strong> : <code>here</code>, <code>data.table</code>,
+<code>arrow</code></p>
+<p><strong>Colonnes conservées</strong> : identifiants
+(<code>idcom</code>, <code>annee</code>, <code>redistrictee</code>),
+taux de TH et de TFPB (bruts, votés, harmonisés, <code>e42</code>),
+covariables de population, ménages et logement (millésime 2012), revenu
+médian (2013), tourisme (2015), chômage (2012).</p>
+<p><strong>Résultat</strong> : 33 474 communes uniques.</p>
+</details>
+<details>
+<summary>
+<b>Script 9 — <code>build_mvtepci_reel.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : construire le contrôle du bruit
+institutionnel lié aux recompositions intercommunales. Le script établit
+une typologie des mouvements de périmètre EPCI, en distinguant les
+communes qui changent elles-mêmes d’EPCI (<em>actrices</em>) de celles
+dont l’EPCI change de composition autour d’elles
+(<em>spectatrices</em>). Il en déduit <code>mvtepci_reel</code> et
+<code>annees_depuis_mvt_reel</code>, qu’il ajoute à
+<code>panel_analyse</code>.</p>
+<p><strong>Entrées</strong> : <code>panel_analyse.parquet</code>,
+<code>EIMC_CHANGE_2000_2024.csv</code> (Agrawal, Breuillé, Lafond et
+Tricaud) <br> <strong>Sorties</strong> :
+<code>panel_analyse.parquet</code> (réécrit),
+<code>output/diag_mvt_epci/analyses_mvtepci.xlsx</code> <br>
+<strong>Packages</strong> : <code>here</code>, <code>data.table</code>,
+<code>arrow</code>, <code>openxlsx</code></p>
+<p><strong>Typologie</strong> (<code>type_mvt</code>, par transition
+annuelle, à partir de <code>siren_eimc</code>, <code>same_lists</code>,
+<code>pure_merger</code>, <code>nbmun_eimc_banatic</code>) :</p>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Définition</th>
+<th>Statut</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>fusion_pure</code></td>
+<td>la commune change de SIREN EPCI, par fusion pure d’EPCI</td>
+<td>retenue</td>
+</tr>
+<tr class="even">
+<td><code>transfert_direct</code></td>
+<td>la commune change de SIREN EPCI, hors fusion pure</td>
+<td>retenue</td>
+</tr>
+<tr class="odd">
+<td><code>isolee_rejoint_epci</code> / <code>devient_isolee</code></td>
+<td>la commune rejoint / quitte un EPCI</td>
+<td>écartée (effectif faible)</td>
+</tr>
+<tr class="even">
+<td><code>epci_grossit</code> / <code>epci_retrecit</code> /
+<code>epci_change_compo_indetermine</code></td>
+<td>la commune garde son EPCI, qui gagne / perd / échange des
+communes</td>
+<td>spectatrice</td>
+</tr>
+<tr class="odd">
+<td><code>stable</code></td>
+<td>aucun changement</td>
+<td>référence</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Variables ajoutées</strong> :</p>
+<ul>
+<li><code>type_mvt</code></li>
+<li><code>mvtepci_reel</code> : 1 si <code>fusion_pure</code> ou
+<code>transfert_direct</code>, 0 sinon</li>
+<li><code>annees_depuis_mvt_reel</code> : nombre d’années depuis le
+dernier mouvement réel (0 l’année du mouvement, −1 si aucun
+mouvement)</li>
+</ul>
+<p><strong>Diagnostics</strong> (enregistrés dans l’Excel) : taux de
+mouvement par année, répartition des types, équilibre de
+<code>mvtepci_reel</code> entre les groupes de Berland (2017), variation
+des taux TH par type, part des communes qui ajustent leur taux, profil
+des communes selon <code>mvtepci_reel</code> et l’ajustement.</p>
+<p><strong>Remarques</strong> :</p>
+<ul>
+<li><code>panel_analyse</code> est restreint à
+<strong>2014-2022</strong> par ce script : c’est la période de
+l’extension TFPB (<code>did_tf.R</code>).</li>
+<li>5 communes de Haute-Marne (52033, 52124, 52266, 52278, 52465) sont
+absentes de la source EIMC : <code>mvtepci_reel = 0</code> par
+défaut.</li>
+</ul>
+</details>
+</div>
+</div>
+<div id="statistiques-descriptives" class="section level3">
+<h3>Statistiques descriptives</h3>
+<p>Les scripts se trouvent dans <code>script/stat_des/</code>. Ils
+lisent <code>panel_final</code> ou <code>panel_analyse</code> (scripts 8
+et 9) et écrivent leurs figures dans
+<code>output/&lt;nom_du_script&gt;/</code>. Ils sont indépendants les
+uns des autres.</p>
+<details>
+<summary>
+<b>Fonctions — <code>fonctions_graphs.R</code></b>
+</summary>
+<p><strong>Ne se lance pas seul</strong> : appelé avec
+<code>source()</code> par <code>build_stats_th.R</code> et
+<code>build_stats_tf.R</code>.</p>
+<table>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Section</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Style</td>
+<td><code>theme_figures</code>, <code>minuscule_debut()</code></td>
+</tr>
+<tr class="even">
+<td>Ruptures réglementaires</td>
+<td>TH : <code>ruptures</code>, <code>guide_ruptures</code>,
+<code>gel_taux</code> (gel légal 2020-2022) · TFPB :
+<code>ruptures_tf</code>, <code>guide_ruptures_tf</code> (transfert
+2021)</td>
+</tr>
+<tr class="odd">
+<td>Classes de taille</td>
+<td><code>classify_taille_standard()</code> (6 classes à bornes rondes),
+<code>classify_taille_fine()</code> (6 classes calées sur les quantiles,
+utilisée par défaut) + couleurs et ordres de légende</td>
+</tr>
+<tr class="even">
+<td>Agrégation</td>
+<td><code>agg_taille()</code> : moyenne d’une variable par année ×
+taille, avec une ligne « Ensemble »</td>
+</tr>
+<tr class="odd">
+<td>Figures d’évolution</td>
+<td><code>build_figures_taux()</code> (TH) et
+<code>build_figures_taux_tf()</code> (TFPB) : 4 figures (bloc, commune,
+EPCI, variation annuelle)</td>
+</tr>
+<tr class="even">
+<td>Décomposition</td>
+<td><code>build_decomposition_bloc()</code> : contributions commune /
+EPCI à la variation du taux du bloc, par taille, avec filtre optionnel
+sur <code>mvtepci_reel</code></td>
+</tr>
+<tr class="odd">
+<td>Mécanisme EPCI</td>
+<td><code>analyse_mecanisme_mvtepci()</code>,
+<code>fig_convergence_mvtepci()</code> : variation du taux EPCI selon le
+type de mouvement et le taux initial</td>
+</tr>
+<tr class="even">
+<td>Contrefactuel</td>
+<td><code>build_contrefactuel()</code> : tendance pré-choc extrapolée vs
+taux observé</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Packages</strong> : <code>here</code>,
+<code>data.table</code>, <code>arrow</code>, <code>ggplot2</code>,
+<code>ggnewscale</code></p>
+</details>
+<details>
+<summary>
+<b>Taux de TH — <code>build_stats_th.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : évolution des taux de TH (bloc communal,
+commune, EPCI) selon la taille des communes, décomposition des
+variations entre commune et EPCI, effet miroir de 2017 et rattrapage
+après le gel des taux.</p>
+<p><strong>Entrées</strong> : <code>panel_analyse.parquet</code>,
+<code>fonctions_graphs.R</code> <br> <strong>Sorties</strong>
+(<code>output/stats_th/</code>) :</p>
+<table>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Fichier</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>fig1_…</code> à <code>fig4_…_th.png</code></td>
+<td>taux du bloc / commune / EPCI / variation annuelle, découpage
+standard</td>
+</tr>
+<tr class="even">
+<td><code>fig12_…</code> à <code>fig42_…_th.png</code></td>
+<td>mêmes figures, découpage fin</td>
+</tr>
+<tr class="odd">
+<td><code>fig5_decomposition_niveau.png</code></td>
+<td>contributions commune / EPCI par taille, toutes communes</td>
+</tr>
+<tr class="even">
+<td><code>fig6_decomposition_niveau_mvtepci0.png</code></td>
+<td>idem, communes sans mouvement EPCI</td>
+</tr>
+<tr class="odd">
+<td><code>fig6d_decomposition_ensemble.png</code></td>
+<td>idem, ensemble des communes (2015-2022)</td>
+</tr>
+<tr class="even">
+<td><code>fig7_part_epci_mvtepci0.png</code></td>
+<td>part de l’EPCI dans le taux du bloc</td>
+</tr>
+<tr class="odd">
+<td><code>fig10_contrefactuel_rattrapage.png</code></td>
+<td>taux observé vs tendance pré-gel</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Résultats affichés</strong> : variation des taux commune /
+EPCI en 2017 selon <code>mvtepci_reel</code>, dispersion des taux par
+année, écarts au contrefactuel. <br> <strong>Packages</strong> :
+<code>here</code>, <code>data.table</code>, <code>arrow</code>,
+<code>ggplot2</code>, <code>ggnewscale</code></p>
+<p><strong>Dans le mémoire</strong> : Figure 4
+(<code>fig6d_decomposition_ensemble.png</code>), §2.4.1</p>
+</details>
+<details>
+<summary>
+<b>Taux de TFPB — <code>build_stats_tf.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : même analyse que pour la TH, appliquée à
+la TFPB, sur le taux neutralisé du transfert départemental de 2021
+(<code>tf_com_vote_net</code>, <code>bloc_vote_tf</code>).</p>
+<p><strong>Entrées</strong> : <code>panel_analyse.parquet</code>,
+<code>fonctions_graphs.R</code>, <code>EIMC_CHANGE_2000_2024.csv</code>
+<br> <strong>Sorties</strong> (<code>output/stats_tf/</code>) :</p>
+<table>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Fichier</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>fig4bis_tf_brut_vs_net.png</code></td>
+<td>taux du bloc avant / après neutralisation du transfert</td>
+</tr>
+<tr class="even">
+<td><code>fig1_…</code> à <code>fig4_…_tf.png</code></td>
+<td>taux du bloc / commune / EPCI / variation annuelle, découpage
+fin</td>
+</tr>
+<tr class="odd">
+<td><code>fig5_tf_decomposition_niveau.png</code></td>
+<td>contributions commune / EPCI par taille</td>
+</tr>
+<tr class="even">
+<td><code>fig6_tf_decomposition_niveau_mvtepci0.png</code></td>
+<td>idem, communes sans mouvement EPCI</td>
+</tr>
+<tr class="odd">
+<td><code>fig7_tf_part_epci_mvtepci0.png</code></td>
+<td>part de l’EPCI dans le taux du bloc</td>
+</tr>
+<tr class="even">
+<td><code>fig9_tf_convergence_mvtepci1.png</code></td>
+<td>taux EPCI initial vs variation 2017 (communes en mouvement)</td>
+</tr>
+<tr class="odd">
+<td><code>fig10_tf_residu_post_neutralisation.png</code></td>
+<td>rupture résiduelle en 2021 après neutralisation</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Résultats affichés</strong> : variation des taux en 2017
+selon <code>mvtepci_reel</code>, variation EPCI par type de mouvement,
+dispersion. <br> <strong>Packages</strong> : <code>here</code>,
+<code>data.table</code>, <code>arrow</code>, <code>ggplot2</code>,
+<code>ggnewscale</code></p>
+<p><strong>Dans le mémoire</strong> : aucune figure reprise directement
+(analyses exploratoires)</p>
+</details>
+<details>
+<summary>
+<b>Covariables et taux en 2014 —
+<code>build_stats_base_2014.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : examen des covariables en coupe 2014 :
+distributions, liens avec les taux de TH et de TFPB (commune et EPCI),
+corrélations entre covariables.</p>
+<p><strong>Entrée</strong> : <code>panel_final.parquet</code> <br>
+<strong>Sorties</strong> (<code>output/stats_base_2014/</code>) :</p>
+<ul>
+<li>distributions : <code>fig_distribution_th_tfpb.png</code>,
+<code>fig_distribution_covariates.png</code>,
+<code>distrib_pop.png</code>, <code>distrib_th_2014.png</code>,
+<code>distrib_tfb_2014.png</code>,
+<code>distrib_th_epci_2014.png</code>,
+<code>distrib_tfb_epci_2014.png</code></li>
+<li>nuages de points : <code>fig_scatter_&lt;covariable&gt;.png</code>
+(une image par covariable),
+<code>fig_scatter_toutes_covariates.png</code>,
+<code>fig_comparaison_tourisme.png</code>,
+<code>fig_scatter_log_pop_tot_12.png</code>,
+<code>scatter_th_tfb.png</code></li>
+<li>corrélations : <code>table_comparaison_correlations.csv</code>
+(Spearman, covariable × taux),
+<code>fig_matrice_correlation.png</code></li>
+</ul>
+<p><strong>Packages</strong> : <code>here</code>,
+<code>data.table</code>, <code>arrow</code>, <code>ggplot2</code>,
+<code>scales</code>, <code>corrplot</code>, <code>gridExtra</code></p>
+<p><strong>Dans le mémoire</strong> : aucune figure reprise directement
+(analyses exploratoires)</p>
+</details>
+<details>
+<summary>
+<b>Communes nouvelles — <code>build_stats_mod32.R</code> (script
+annexe)</b>
+</summary>
+<blockquote>
+<p>Script annexe. La carte par département (<code>dep_fus.png</code>)
+nécessite des objets (<code>deps_choro</code>, <code>deps_label</code>)
+qui ne sont pas créés dans le script : elle n’est pas reproductible en
+l’état.</p>
+</blockquote>
+<p><strong>Objectif</strong> : caractériser les communes exclues du
+panel parce qu’elles ont fusionné. Seules les communes nouvelles
+(<code>mod</code> 32) sont retenues, soit 98,6 % des mouvements.</p>
+<p><strong>Entrées</strong> : <code>cov_geo14.parquet</code>,
+<code>communes_redistrictees.rds</code>,
+<code>v_mvt_commune_2025.csv</code> ; <strong>téléchargés à
+l’exécution</strong> : coordonnées des communes (opendatasoft) et
+contours des départements (france-geojson) <br> <strong>Sorties</strong>
+(<code>output/stats_mod32/</code>) :</p>
+<table>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Fichier</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>tableau_moyennes.html</code>,
+<code>tableau_medianes.html</code></td>
+<td>tableaux d’équilibre stables vs fusionnées</td>
+</tr>
+<tr class="even">
+<td><code>distrib_pop_fus_stables.png</code></td>
+<td>répartition par tranche de population</td>
+</tr>
+<tr class="odd">
+<td><code>scatter_rs_redistr.png</code></td>
+<td>résidences secondaires vs part de fusionnées, par département</td>
+</tr>
+<tr class="even">
+<td><code>com_fus.png</code>, <code>dep_fus.png</code>,
+<code>com_fus_annee.png</code></td>
+<td>cartes des communes fusionnées</td>
+</tr>
+<tr class="odd">
+<td><code>distrib_absorbees.png</code></td>
+<td>nombre de communes absorbées par commune absorbante</td>
+</tr>
+<tr class="even">
+<td><code>distrib_fus_annee_bar.png</code></td>
+<td>nombre de fusions par année</td>
+</tr>
+</tbody>
+</table>
+<p>Les commentaires des graphiques sont dans
+<code>docs/commentaires_graphiques_mod32.pdf</code>.</p>
+<p><strong>Packages</strong> : <code>here</code>, <code>arrow</code>,
+<code>data.table</code>, <code>ggplot2</code>, <code>sf</code>,
+<code>knitr</code>, <code>kableExtra</code>, <code>patchwork</code>,
+<code>rnaturalearth</code>, <code>rnaturalearthdata</code>,
+<code>dplyr</code>, <code>ggrepel</code></p>
+<p><strong>Dans le mémoire</strong> : Figures 2
+(<code>dep_fus.png</code>) et 3 (<code>com_fus_annee.png</code>),
+§2.3</p>
+</details>
+<details>
+<summary>
+<b>Poids des taxes — <code>build_stats_poids_taxes.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : (A) poids relatif de la TH, de la TFPB et
+de la CFE dans les recettes, par taille de commune et dans le temps ;
+(B) reproduction du Graphique 1 de la note IPP (Taugourdeau &amp;
+Berland, 2022) : répartition des taxes locales entre communes et EPCI en
+2017.</p>
+<p><strong>Entrée</strong> : <code>panel_final.parquet</code> <br>
+<strong>Sortie</strong> :
+<code>output/stats_poids_taxes/fig_poids_th_tfpb_cfe.png</code> ; la
+partie B affiche ses résultats dans la console</p>
+<p><strong>Variables REI utilisées</strong> : produits
+<code>h13</code>/<code>h33</code> (TH),
+<code>e13</code>/<code>e33</code> (TFPB),
+<code>b13</code>/<code>b33</code> (TFNB), <code>p13</code> +
+<code>p33_1</code>/<code>p33_2</code>/<code>p33_3</code> (CFE),
+<code>cvaecom</code>/<code>cvaegfp</code> (CVAE), <code>f23</code> à
+<code>f83</code> ventilés par <code>teombenef</code> (TEOM) <br>
+<strong>Packages</strong> : <code>here</code>, <code>data.table</code>,
+<code>arrow</code>, <code>ggplot2</code></p>
+<p><strong>Dans le mémoire</strong> : la Figure 1 est reprise de la note
+IPP ; la partie B en reproduit les chiffres (§1.1)</p>
+</details>
+</div>
+<div id="analyse-et-régressions" class="section level3">
+<h3>Analyse et régressions</h3>
+<p>Les scripts se trouvent dans <code>script/analyse/</code>. Ils lisent
+<code>panel_analyse.parquet</code> (scripts 8 et 9) et reconstruisent
+eux-mêmes les groupes de Berland (2022) : <strong>traité</strong>
+<code>D = 1</code> si <code>pct_rs_12 &lt; 1</code>,
+<strong>contrôle</strong> <code>D = 0</code> si
+<code>pct_rs_12 &gt; 40</code>, réforme en 2017 (<code>Tt</code>,
+<code>Dit = D × Tt</code>). Les tableaux de régression s’affichent dans
+la console, et les figures sont enregistrées dans
+<code>output/did/</code>.</p>
+<details>
+<summary>
+<b>Réplication de Berland (2022) — <code>did_brice.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : répliquer le DiD de Berland (2022) sur la
+TH et la TFPB (2014-2020), puis mesurer la part du coefficient qui
+s’explique par le bruit institutionnel lié aux mouvements d’EPCI, en
+contrôlant pour <code>mvtepci_reel</code>.</p>
+<p><strong>Entrée</strong> : <code>panel_analyse.parquet</code> <br>
+<strong>Packages</strong> : <code>here</code>, <code>data.table</code>,
+<code>arrow</code>, <code>fixest</code>, <code>car</code>,
+<code>stargazer</code>, <code>ggplot2</code>, <code>broom</code>,
+<code>stringr</code></p>
+<p><strong>Étapes</strong> :</p>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Section</th>
+<th>Contenu</th>
+<th>Sortie</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Échantillon</td>
+<td>groupes traité / contrôle, 2014-2020</td>
+<td>console (effectifs)</td>
+</tr>
+<tr class="even">
+<td>2a. Équilibre</td>
+<td>Table 1 : moyenne, écart-type, min, max des covariables par groupe
+(2017)</td>
+<td>console</td>
+</tr>
+<tr class="odd">
+<td>2b. Tendances</td>
+<td>taux moyens H12, H32, E12, E32 par groupe</td>
+<td><code>fig_tendances_{h12,h32,e12,e32}.png</code></td>
+</tr>
+<tr class="even">
+<td>3a-b. OLS</td>
+<td><code>ols</code>, <code>ols_ctrl</code> (avec
+<code>pop_tot_12</code>, <code>txcho_12</code>)</td>
+<td>console</td>
+</tr>
+<tr class="odd">
+<td>3c. TWFE</td>
+<td>effets fixes commune + année, erreurs-types clusterisées par
+commune</td>
+<td>console</td>
+</tr>
+<tr class="even">
+<td>3d-e. Contrôle EPCI</td>
+<td><code>twfe_ctrl</code> : ajout de
+<code>i(annees_depuis_mvt_reel, ref = -1)</code>, comparaison avec le
+simple indicateur <code>mvtepci_reel</code>, % de réduction du
+coefficient</td>
+<td>console</td>
+</tr>
+<tr class="odd">
+<td>4. Event study</td>
+<td>référence 2016, avec et sans contrôle ; tests de Wald (égalité
+2017-2020)</td>
+<td><code>fig_event_{h12,h32}.png</code></td>
+</tr>
+<tr class="even">
+<td>5a. Placebo</td>
+<td>réforme fictive en 2015 et 2016</td>
+<td>console</td>
+</tr>
+<tr class="odd">
+<td>5b. Seuils</td>
+<td>seuil du groupe contrôle de 5 à 50 % de résidences secondaires</td>
+<td>console</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Dans le mémoire</strong> : §3.1 à §3.5 ; Tableaux 7 à 21 ;
+Figures 5 à 7</p>
+</details>
+<details>
+<summary>
+<b>Extension TFPB 2014-2022 — <code>did_tf.R</code></b>
+</summary>
+<p><strong>Objectif</strong> : étendre le DiD à la TFPB sur 2014-2022.
+La TH est exclue de cette extension, car le gel des taux (2020-2022)
+puis la restriction aux résidences secondaires (2023) ne laissent plus
+de variation exploitable. On utilise le taux communal neutralisé du
+transfert départemental de 2021 (<code>tf_com_vote_net</code>).</p>
+<p><strong>Entrée</strong> : <code>panel_analyse.parquet</code> <br>
+<strong>Sortie</strong> : console uniquement <br>
+<strong>Packages</strong> : <code>here</code>, <code>data.table</code>,
+<code>arrow</code>, <code>fixest</code>, <code>stargazer</code></p>
+<p><strong>Spécifications</strong> : OLS, TWFE, TWFE avec contrôle
+<code>annees_depuis_mvt_reel</code>, event study (référence 2016), avec
+et sans contrôle, pour E12 (net) et E32.</p>
+<p><strong>Dans le mémoire</strong> : §3.6 ; Tableaux 22 et 23</p>
+</details>
+</div>
+</div>
+<div id="correspondance-avec-le-mémoire" class="section level2">
+<h2>Correspondance avec le mémoire</h2>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Élément du mémoire</th>
+<th>Script</th>
+<th>Sortie</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Figure 1</td>
+<td>reprise de la note IPP (Taugourdeau &amp; Berland, 2022) ;
+reproduite par <code>build_stats_poids_taxes.R</code> (partie B)</td>
+<td>console</td>
+</tr>
+<tr class="even">
+<td>Figures 2 et 3, §2.3</td>
+<td><code>build_stats_mod32.R</code></td>
+<td><code>output/stats_mod32/dep_fus.png</code>,
+<code>com_fus_annee.png</code></td>
+</tr>
+<tr class="odd">
+<td>Tableau 3</td>
+<td><code>build_mapping_rei.R</code> + analyse manuelle</td>
+<td><code>docs/documentation_nonmatchs_REI.xlsx</code></td>
+</tr>
+<tr class="even">
+<td>Figure 4</td>
+<td><code>build_stats_th.R</code></td>
+<td><code>output/stats_th/fig6d_decomposition_ensemble.png</code></td>
+</tr>
+<tr class="odd">
+<td>Tableaux 5 et 6, §2.4.3 et §2.4.4</td>
+<td><code>build_mvtepci_reel.R</code></td>
+<td><code>output/diag_mvt_epci/analyses_mvtepci.xlsx</code></td>
+</tr>
+<tr class="even">
+<td>Figures 5 et 6</td>
+<td><code>did_brice.R</code> (2b)</td>
+<td><code>output/did/fig_tendances_h12.png</code>,
+<code>fig_tendances_e12.png</code></td>
+</tr>
+<tr class="odd">
+<td>Tableaux 7 et 8</td>
+<td><code>did_brice.R</code> (2a)</td>
+<td>console</td>
+</tr>
+<tr class="even">
+<td>Tableau 9</td>
+<td><code>did_brice.R</code> (3d-e)</td>
+<td>console</td>
+</tr>
+<tr class="odd">
+<td>Tableaux 10 et 11</td>
+<td><code>did_brice.R</code> (3a-b)</td>
+<td>console (<code>stargazer</code>)</td>
+</tr>
+<tr class="even">
+<td>Tableau 12</td>
+<td><code>did_brice.R</code> (3c)</td>
+<td>console</td>
+</tr>
+<tr class="odd">
+<td>Tableau 13</td>
+<td><code>did_brice.R</code> (3d)</td>
+<td>console</td>
+</tr>
+<tr class="even">
+<td>Tableaux 14 à 16, Figure 7</td>
+<td><code>did_brice.R</code> (4)</td>
+<td>console, <code>output/did/fig_event_h12.png</code></td>
+</tr>
+<tr class="odd">
+<td>Tableaux 17 à 20</td>
+<td><code>did_brice.R</code> (5a)</td>
+<td>console</td>
+</tr>
+<tr class="even">
+<td>Tableau 21</td>
+<td><code>did_brice.R</code> (5b, <code>table_par_seuil()</code>)</td>
+<td>console</td>
+</tr>
+<tr class="odd">
+<td>Tableaux 22 et 23</td>
+<td><code>did_tf.R</code></td>
+<td>console</td>
+</tr>
+<tr class="even">
+<td>Annexe 6 (équivalence OLS/TWFE)</td>
+<td><code>script/analyse/</code> (à ajouter)</td>
+<td>console</td>
+</tr>
+</tbody>
+</table>
+<p>Les tableaux de régression produits par <code>etable()</code>
+(<code>fixest</code>) utilisent les seuils de significativité de
+<code>fixest</code> : *** p&lt;0,001 ; ** p&lt;0,01 ; * p&lt;0,05 ; .
+p&lt;0,1.</p>
+</div>
+<div id="citation-et-licence" class="section level2">
+<h2>Citation et licence</h2>
+<p>Penasse, C. (2026). <em>Réforme de la taxe d’habitation : réplication
+d’un effet de transfert fiscal, corrigé du bruit institutionnel lié aux
+recompositions intercommunales</em>. Mémoire de stage, M2 Applied
+Economics, Toulouse School of Economics / CREST. Données : [DOI
+Zenodo].</p>
+<p>Code sous licence MIT. Données dérivées sous licence CC BY 4.0 ; les
+données sources restent soumises à la licence de leurs producteurs
+(Licence Ouverte Etalab pour la DGFiP et l’INSEE).</p>
+</div>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
